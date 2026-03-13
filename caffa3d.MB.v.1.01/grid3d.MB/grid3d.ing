@@ -1,0 +1,6 @@
+      COMMON /GRID/ SCF,X(NXYZA),Y(NXYZA),Z(NXYZA),
+     *       XC(NXYZA),YC(NXYZA),ZC(NXYZA),
+     *       FX(NXYZA),FY(NXYZA),FZ(NXYZA),VOL(NXYZA),
+     *       SRDW(NWA),XNW(NWA),YNW(NWA),ZNW(NWA),
+     *       SRDS(NSA),XNS(NSA),YNS(NSA),ZNS(NSA),FOC(NOCA) 
+

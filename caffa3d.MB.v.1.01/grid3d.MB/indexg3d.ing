@@ -1,0 +1,2 @@
+      COMMON /INDEXG/ NI,NJ,NK,NIM,NJM,NKM,NIJ,NIJK,
+     *       LI(NXA),LK(NZA)

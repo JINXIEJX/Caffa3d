@@ -1,0 +1,46 @@
+T T T T                  LSTORE,LCALG,LPRINT,LPLOT
+0                        IDIR
+039 081                  NICV NJCV     '2D section: West block'
+1                        NLINES(L)     '2D section south side'
++000.0000 +000.0000        XLS YLS
++000.4815 +000.0000        XLE YLE
+ 039 1                     NSEG LTYP
+ 0.0  0.0                  DX1 EXP
+1                        NLINES(L)     '2D section north side'
++000.0000 +001.0000        XLS YLS
++000.4815 +001.0000        XLE YLE
+ 039 1                     NSEG LTYP      
+ 0.0  0.0                  DX1 EXP
+1                        NLINES(L)     '2D section west side'
++000.0000 +000.0000        XLS YLS
++000.0000 +001.0000        XLE YLE
+ 081 1                     NSEG LTYP      
+ 0.0  0.0                  DX1 EXP
+1                        NLINES(L)     '2D section east side'
++000.4815 +000.0000        XLS YLS
++000.4815 +001.0000        XLE YLE
+ 081 1                     NSEG LTYP      
+ 0.0  0.0                  DX1 EXP
+081                      NKCV          ' Z node distribution' 
+1                        NLINES(L)
++000.0000                  XLS YLS
++001.0000                  XLE YLE
+ 081 1                     NSEG LTYP      
+ 0.0  0.0                  DX1 EXP
+1                        NZREGIONS
+001 041 001 083           IS IE JS JE
+0 0 0 0 0 0 0             A0 A1 A2 A3 A4 A5 A6
+1 0 0 0 0 0 0             A0 A1 A2 A3 A4 A5 A6
+6                        NBREGIONS                   'BC. sections'
+001 041 001 083 001 001  IS IE JS JE KS KE (BOTTOM)
+4  1                      LBTYP
+001 041 001 083 083 083  IS IE JS JE KS KE (TOP)
+4  1                      LBTYP
+001 001 001 083 001 083  IS IE JS JE KS KE (WEST)
+4  1                      LBTYP
+041 041 002 082 002 082  IS IE JS JE KS KE (EAST)
+10 1                      LBTYP
+001 041 001 001 001 083  IS IE JS JE KS KE (SOUTH)
+4  1                      LBTYP
+001 041 083 083 001 083  IS IE JS JE KS KE (NORTH)
+4  2                      LBTYP
